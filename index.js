@@ -135,6 +135,9 @@ async function sendQuiz(data) {
 async function handleUpdate(update) {
   if (update.poll_answer) {
     const vote = update.poll_answer;
+    console.log("POLL ANSWER RECEIVED:", vote.poll_id);
+console.log("VOTER:", vote.user?.id);
+console.log("OPTIONS:", vote.option_ids);
     const poll = polls.get(vote.poll_id);
 
     if (!poll || !vote.user) return;
