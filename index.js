@@ -139,6 +139,7 @@ async function handleUpdate(update) {
 console.log("VOTER:", vote.user?.id);
 console.log("OPTIONS:", vote.option_ids);
     const poll = polls.get(vote.poll_id);
+    console.log("POLL FOUND:", !!poll, "CORRECT ID:", poll?.correct_option_id);
 
     if (!poll || !vote.user) return;
     if (String(vote.user.id) === ADMIN_USER_ID) return;
@@ -153,6 +154,7 @@ console.log("OPTIONS:", vote.option_ids);
     const correct = vote.option_ids.includes(
       poll.correct_option_id
     );
+    console.log("IS CORRECT:", correct);
 
     const now = new Date();
 
