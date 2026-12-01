@@ -1,0 +1,1711 @@
+{
+  "title": "نسخه‌خوان هوشمند - بانک سوالات سه‌زبانه",
+  "language_codes": [
+    "dari",
+    "pashto",
+    "english"
+  ],
+  "question_count": 50,
+  "questions": [
+    {
+      "id": 1,
+      "category": "فارماکولوژی",
+      "question": {
+        "dari": "فارماکولوژی کدام علم را مطالعه می‌کند؟",
+        "english": "What does pharmacology study?",
+        "pashto": "فارماکولوژي څه شی مطالعه کوي؟"
+      },
+      "options": [
+        {
+          "dari": "امراض",
+          "english": "Diseases",
+          "pashto": "ناروغۍ"
+        },
+        {
+          "dari": "حیات",
+          "english": "Life",
+          "pashto": "ژوند"
+        },
+        {
+          "dari": "دواها و تأثیر متقابل آن‌ها با بدن",
+          "english": "Drugs and their interactions with the body",
+          "pashto": "درمل او له بدن سره یې متقابل اغېز"
+        },
+        {
+          "dari": "ساختمان نباتات",
+          "english": "Plant structure",
+          "pashto": "د نباتاتو جوړښت"
+        }
+      ],
+      "correct_option_id": 2,
+      "explanation_dari": "در جزوه، فارماکولوژی علم مطالعه دوا و تأثیرات متقابل آن با عضویت انسان تعریف شده است.",
+      "source": "سوالات فارمکولوژی، صفحه ۱"
+    },
+    {
+      "id": 2,
+      "category": "فارماکولوژی",
+      "question": {
+        "dari": "فارماکوکینتیک به کدام رابطه اشاره دارد؟",
+        "english": "What does pharmacokinetics describe?",
+        "pashto": "فارماکوکینیتیک کومه اړیکه بیانوي؟"
+      },
+      "options": [
+        {
+          "dari": "تأثیر بدن بر دوا",
+          "english": "The body's effect on the drug",
+          "pashto": "پر درملو د بدن اغېز"
+        },
+        {
+          "dari": "تأثیر دوا بر بدن",
+          "english": "The drug's effect on the body",
+          "pashto": "پر بدن د درملو اغېز"
+        },
+        {
+          "dari": "عوارض جانبی تنها",
+          "english": "Side effects only",
+          "pashto": "یوازې جانبي عوارض"
+        },
+        {
+          "dari": "ساخت دوا",
+          "english": "Drug formulation",
+          "pashto": "د درملو جوړښت"
+        }
+      ],
+      "correct_option_id": 0,
+      "explanation_dari": "در متن جزوه، اصطلاح «عضویت با دوا چه می‌کند» با فارماکوکینتیک پیوند داده شده است.",
+      "source": "سوالات فارمکولوژی، صفحه ۱"
+    },
+    {
+      "id": 3,
+      "category": "فارماکولوژی",
+      "question": {
+        "dari": "فارماکودینامیک به کدام موضوع مربوط است؟",
+        "english": "Which subject is pharmacodynamics related to?",
+        "pashto": "فارماکوډینامیک له کومې موضوع سره تړاو لري؟"
+      },
+      "options": [
+        {
+          "dari": "تأثیر دوا بر عضویت",
+          "english": "Drug's effect on the body",
+          "pashto": "پر بدن د درملو اغېز"
+        },
+        {
+          "dari": "جذب و دفع دوا",
+          "english": "Drug absorption and excretion",
+          "pashto": "د درملو جذب او اطراح"
+        },
+        {
+          "dari": "ساختار بسته‌بندی",
+          "english": "Packaging structure",
+          "pashto": "د بسته‌بندۍ جوړښت"
+        },
+        {
+          "dari": "منابع طبیعی دوا",
+          "english": "Natural sources of drugs",
+          "pashto": "د درملو طبیعي سرچینې"
+        }
+      ],
+      "correct_option_id": 0,
+      "explanation_dari": "جزوه فارماکولوژی «دوا با عضویت چه می‌کند» را فارماکودینامیک معرفی می‌کند.",
+      "source": "سوالات فارمکولوژی، صفحه ۱"
+    },
+    {
+      "id": 4,
+      "category": "فارماکولوژی",
+      "question": {
+        "dari": "Therapeutics در جزوه چگونه تعریف شده است؟",
+        "english": "How is therapeutics defined in the handout?",
+        "pashto": "په جزوه کې Therapeutics څنګه تعریف شوی؟"
+      },
+      "options": [
+        {
+          "dari": "استعمال ادویه در تداوی و وقایه امراض",
+          "english": "Use of medicines in treatment and prevention of diseases",
+          "pashto": "د ناروغیو په درملنه او مخنیوي کې د درملو کارول"
+        },
+        {
+          "dari": "مطالعه ساختمان دوا",
+          "english": "Study of drug structure",
+          "pashto": "د درملو د جوړښت مطالعه"
+        },
+        {
+          "dari": "مطالعه حیات",
+          "english": "Study of life",
+          "pashto": "د ژوند مطالعه"
+        },
+        {
+          "dari": "اندازه‌گیری مواد",
+          "english": "Measurement of substances",
+          "pashto": "د موادو اندازه کول"
+        }
+      ],
+      "correct_option_id": 0,
+      "explanation_dari": "در صفحه دوم جزوه، درمان‌پژوهی استعمال ادویه در تداوی و وقایه امراض بیان شده است.",
+      "source": "سوالات فارمکولوژی، صفحه ۲"
+    },
+    {
+      "id": 5,
+      "category": "فارماکولوژی",
+      "question": {
+        "dari": "فارمسی در جزوه به کدام فعالیت‌ها مربوط دانسته شده است؟",
+        "english": "Which activities does the handout associate with pharmacy?",
+        "pashto": "په جزوه کې فارمسي له کومو فعالیتونو سره تړل شوې؟"
+      },
+      "options": [
+        {
+          "dari": "تشخیص امراض تنها",
+          "english": "Diagnosis only",
+          "pashto": "یوازې د ناروغیو تشخیص"
+        },
+        {
+          "dari": "شناسایی، ترکیب و توزیع ادویه",
+          "english": "Identification, compounding and distribution of medicines",
+          "pashto": "د درملو پېژندنه، ترکیب او وېش"
+        },
+        {
+          "dari": "جراحی",
+          "english": "Surgery",
+          "pashto": "جراحي"
+        },
+        {
+          "dari": "نمونه‌گیری محیطی",
+          "english": "Environmental sampling",
+          "pashto": "د چاپېریال نمونه اخیستنه"
+        }
+      ],
+      "correct_option_id": 1,
+      "explanation_dari": "جزوه فارمسی را علم شناسایی، ترکیب و توزیع ادویه معرفی می‌کند.",
+      "source": "سوالات فارمکولوژی، صفحه ۲"
+    },
+    {
+      "id": 6,
+      "category": "فارمسیوتیک",
+      "question": {
+        "dari": "گرانولیشن در فارمسیوتیک چند روش عمده دارد؟",
+        "english": "How many main granulation methods are described?",
+        "pashto": "په فارمسیوتیک کې د ګرانولېشن څو اساسي طریقې دي؟"
+      },
+      "options": [
+        {
+          "dari": "یک",
+          "english": "One",
+          "pashto": "یوه"
+        },
+        {
+          "dari": "دو",
+          "english": "Two",
+          "pashto": "دوه"
+        },
+        {
+          "dari": "سه",
+          "english": "Three",
+          "pashto": "درې"
+        },
+        {
+          "dari": "چهار",
+          "english": "Four",
+          "pashto": "څلور"
+        }
+      ],
+      "correct_option_id": 1,
+      "explanation_dari": "در متن جلد سوم، گرانولیشن به دو روش خشک و مرطوب تقسیم شده است.",
+      "source": "فارمسیوتیک جلد سوم، بخش گرانولیشن"
+    },
+    {
+      "id": 7,
+      "category": "فارمسیوتیک",
+      "question": {
+        "dari": "دو روش عمده گرانولیشن کدام‌اند؟",
+        "english": "What are the two main granulation methods?",
+        "pashto": "د ګرانولېشن دوه اساسي طریقې کومې دي؟"
+      },
+      "options": [
+        {
+          "dari": "خشک و مرطوب",
+          "english": "Dry and wet",
+          "pashto": "وچه او لنده"
+        },
+        {
+          "dari": "سرد و گرم",
+          "english": "Cold and hot",
+          "pashto": "سړه او ګرمه"
+        },
+        {
+          "dari": "قندی و فلمی",
+          "english": "Sugar and film",
+          "pashto": "قندي او فلمي"
+        },
+        {
+          "dari": "فشاری و جذبی",
+          "english": "Compression and absorption",
+          "pashto": "فشاري او جذبي"
+        }
+      ],
+      "correct_option_id": 0,
+      "explanation_dari": "جلد سوم دو روش Dry Granulation و Wet Granulation را ذکر می‌کند.",
+      "source": "فارمسیوتیک جلد سوم، بخش گرانولیشن"
+    },
+    {
+      "id": 8,
+      "category": "فارمسیوتیک",
+      "question": {
+        "dari": "تابلیت‌های پوش‌دار در متن به چند نوع تقسیم شده‌اند؟",
+        "english": "Into how many types are coated tablets divided in the text?",
+        "pashto": "په متن کې پوښل شوي تابلیتونه په څو ډولونو وېشل شوي؟"
+      },
+      "options": [
+        {
+          "dari": "یک",
+          "english": "One",
+          "pashto": "یوه"
+        },
+        {
+          "dari": "دو",
+          "english": "Two",
+          "pashto": "دوه"
+        },
+        {
+          "dari": "سه",
+          "english": "Three",
+          "pashto": "درې"
+        },
+        {
+          "dari": "پنج",
+          "english": "Five",
+          "pashto": "پنځه"
+        }
+      ],
+      "correct_option_id": 1,
+      "explanation_dari": "دو نوع ذکر شده: پوش قندی و پوش فلمی.",
+      "source": "فارمسیوتیک جلد سوم، بخش تابلیت‌های پوش‌دار"
+    },
+    {
+      "id": 9,
+      "category": "فارمسیوتیک",
+      "question": {
+        "dari": "یکی از اهداف پوش قندی تابلیت چیست؟",
+        "english": "What is one purpose of sugar-coating tablets?",
+        "pashto": "د تابلیتونو د قندي پوښ یو هدف څه دی؟"
+      },
+      "options": [
+        {
+          "dari": "افزایش طعم نامطبوع",
+          "english": "Increase unpleasant taste",
+          "pashto": "د ناخوښ خوند زیاتول"
+        },
+        {
+          "dari": "پوشاندن طعم و بوی نامطبوع",
+          "english": "Mask unpleasant taste and odor",
+          "pashto": "د ناخوښ خوند او بوی پټول"
+        },
+        {
+          "dari": "افزایش وزن دوا برای دوز بیشتر",
+          "english": "Increase drug weight for a higher dose",
+          "pashto": "د لوړې اندازې لپاره د درملو وزن زیاتول"
+        },
+        {
+          "dari": "جلوگیری از تراکم",
+          "english": "Prevent compression",
+          "pashto": "د تراکم مخنیوی"
+        }
+      ],
+      "correct_option_id": 1,
+      "explanation_dari": "جزوه می‌گوید پوش قندی برای از بین بردن طعم و بوی نامطبوع بعضی ادویه به‌کار می‌رود.",
+      "source": "فارمسیوتیک جلد سوم، بخش Sugar-coated tablets"
+    },
+    {
+      "id": 10,
+      "category": "فارمسیوتیک",
+      "question": {
+        "dari": "کدام مورد در کنترول حین تولید تابلیت (IPQC) بررسی می‌شود؟",
+        "english": "Which parameter is checked during tablet in-process quality control (IPQC)?",
+        "pashto": "د تابلیتونو د تولید پر مهال په IPQC کې کوم معیار کتل کېږي؟"
+      },
+      "options": [
+        {
+          "dari": "رنگ لباس کارمند",
+          "english": "Staff clothing color",
+          "pashto": "د کارکوونکي د جامو رنګ"
+        },
+        {
+          "dari": "وزن، سختی، ضخامت و زمان متلاشی‌شدن",
+          "english": "Weight, hardness, thickness and disintegration time",
+          "pashto": "وزن، کلکوالی، پنډوالی او د ماتېدو وخت"
+        },
+        {
+          "dari": "قیمت بازار",
+          "english": "Market price",
+          "pashto": "د بازار بیه"
+        },
+        {
+          "dari": "نام کارخانه",
+          "english": "Factory name",
+          "pashto": "د فابریکې نوم"
+        }
+      ],
+      "correct_option_id": 1,
+      "explanation_dari": "جلد سوم بررسی وزن، سختی، ضخامت، زمان متلاشی‌شدن و وضعیت ظاهری را در جریان کار ذکر می‌کند.",
+      "source": "فارمسیوتیک جلد سوم، بخش IPQC"
+    },
+    {
+      "id": 11,
+      "category": "کیمیای تحلیلی",
+      "question": {
+        "dari": "در کیمیای تحلیلی، ماده‌ای که اندازه و تعیین می‌شود چه نام دارد؟",
+        "english": "What is the substance being measured and determined called in analytical chemistry?",
+        "pashto": "په تحلیلي کیمیا کې هغه ماده چې اندازه او ټاکل کېږي څه نومېږي؟"
+      },
+      "options": [
+        {
+          "dari": "Sample",
+          "english": "نمونه",
+          "pashto": "نمونه"
+        },
+        {
+          "dari": "Analyte",
+          "english": "آنالیت",
+          "pashto": "انالیت"
+        },
+        {
+          "dari": "Aliquot",
+          "english": "الیکوت",
+          "pashto": "الیکوټ"
+        },
+        {
+          "dari": "Replicate",
+          "english": "تکرار",
+          "pashto": "تکراري نمونه"
+        }
+      ],
+      "correct_option_id": 1,
+      "explanation_dari": "در متن کتاب، ماده‌ای که اندازه و تعیین می‌گردد Analyte نامیده شده است.",
+      "source": "کیمیای تحلیلی، فصل اول"
+    },
+    {
+      "id": 12,
+      "category": "کیمیای تحلیلی",
+      "question": {
+        "dari": "پروسه اندازه‌گیری یک Analyte چه نام دارد؟",
+        "english": "What is the process of measuring an analyte called?",
+        "pashto": "د انالیت د اندازه کولو پروسه څه نومېږي؟"
+      },
+      "options": [
+        {
+          "dari": "Determination",
+          "english": "تعیین",
+          "pashto": "ټاکنه"
+        },
+        {
+          "dari": "Dilution",
+          "english": "رقیق‌سازی",
+          "pashto": "رقیق کول"
+        },
+        {
+          "dari": "Filtration",
+          "english": "تصفیه",
+          "pashto": "فلټر کول"
+        },
+        {
+          "dari": "Extraction",
+          "english": "استخراج",
+          "pashto": "استخراج"
+        }
+      ],
+      "correct_option_id": 0,
+      "explanation_dari": "کتاب جریان اندازه‌گیری یک آنالیت را Determination می‌نامد.",
+      "source": "کیمیای تحلیلی، فصل اول"
+    },
+    {
+      "id": 13,
+      "category": "کیمیای تحلیلی",
+      "question": {
+        "dari": "Precision در متن کتاب به چه معناست؟",
+        "english": "What does precision mean in the textbook?",
+        "pashto": "په کتاب کې Precision څه معنا لري؟"
+      },
+      "options": [
+        {
+          "dari": "درجه مشابهت اندازه‌گیری‌های تکراری",
+          "english": "Closeness among replicate measurements",
+          "pashto": "د تکراري اندازه‌ګیریو نږدېوالی"
+        },
+        {
+          "dari": "مقدار ماده در نمونه",
+          "english": "Amount of substance in a sample",
+          "pashto": "په نمونه کې د مادې اندازه"
+        },
+        {
+          "dari": "سرعت حل‌شدن",
+          "english": "Dissolution rate",
+          "pashto": "د حل کېدو چټکتیا"
+        },
+        {
+          "dari": "رنگ محلول",
+          "english": "Solution color",
+          "pashto": "د محلول رنګ"
+        }
+      ],
+      "correct_option_id": 0,
+      "explanation_dari": "Precision برای بیان درجه مشابهت اندازه‌گیری‌های تکراری به‌کار رفته است.",
+      "source": "کیمیای تحلیلی، اصطلاحات"
+    },
+    {
+      "id": 14,
+      "category": "کیمیای تحلیلی",
+      "question": {
+        "dari": "Aliquot در کتاب به چه اشاره دارد؟",
+        "english": "What does aliquot refer to in the book?",
+        "pashto": "په کتاب کې Aliquot څه ته اشاره کوي؟"
+      },
+      "options": [
+        {
+          "dari": "یک حجم گرفته‌شده از محلول بزرگ‌تر",
+          "english": "A measured portion taken from a larger solution",
+          "pashto": "له لوی محلول څخه اخیستل شوې ټاکلې برخه"
+        },
+        {
+          "dari": "تمام نمونه جامد",
+          "english": "The entire solid sample",
+          "pashto": "ټوله جامده نمونه"
+        },
+        {
+          "dari": "ماده اخلال‌کننده",
+          "english": "Interfering substance",
+          "pashto": "مداخله کوونکې ماده"
+        },
+        {
+          "dari": "نتیجه نهایی",
+          "english": "Final result",
+          "pashto": "وروستۍ پایله"
+        }
+      ],
+      "correct_option_id": 0,
+      "explanation_dari": "کتاب می‌گوید نمونه‌ای که از حجم بزرگ‌تر به شکل محلول گرفته شود Aliquot نام دارد.",
+      "source": "کیمیای تحلیلی، اصطلاحات"
+    },
+    {
+      "id": 15,
+      "category": "کیمیای تحلیلی",
+      "question": {
+        "dari": "Chemical interference در متن به چه چیزی گفته می‌شود؟",
+        "english": "What is called chemical interference in the text?",
+        "pashto": "په متن کې Chemical interference څه ته ویل کېږي؟"
+      },
+      "options": [
+        {
+          "dari": "موادی که نتیجه تجزیه را غلط می‌سازند",
+          "english": "Substances that cause erroneous analytical results",
+          "pashto": "هغه مواد چې د تحلیل پایله ناسمه کوي"
+        },
+        {
+          "dari": "مواد معیار خالص",
+          "english": "Pure reference materials",
+          "pashto": "خالص معیاري مواد"
+        },
+        {
+          "dari": "حلال اصلی",
+          "english": "Main solvent",
+          "pashto": "اصلي محلل"
+        },
+        {
+          "dari": "نمونه شاهد",
+          "english": "Blank sample",
+          "pashto": "تشه نمونه"
+        }
+      ],
+      "correct_option_id": 0,
+      "explanation_dari": "کتاب مواد ایجادکننده نتیجه‌گیری غلط در جریان تجزیه را آیون‌ها یا مواد اخلال‌کننده می‌خواند.",
+      "source": "کیمیای تحلیلی، اصطلاحات"
+    },
+    {
+      "id": 16,
+      "category": "فارمسی شیمیک",
+      "question": {
+        "dari": "اساس ساختمانی ترکیبات اروماتیک در متن کتاب چیست؟",
+        "english": "What is the structural basis of aromatic compounds in the text?",
+        "pashto": "په متن کې د اروماتیکو مرکباتو بنسټیز جوړښت څه دی؟"
+      },
+      "options": [
+        {
+          "dari": "حلقه بنزین",
+          "english": "Benzene ring",
+          "pashto": "د بنزین کړۍ"
+        },
+        {
+          "dari": "حلقه پنتان",
+          "english": "Pentane ring",
+          "pashto": "د پنتان کړۍ"
+        },
+        {
+          "dari": "زنجیر باز بدون حلقه",
+          "english": "Open chain",
+          "pashto": "پرانیستی زنځیر"
+        },
+        {
+          "dari": "حلقه قندی",
+          "english": "Sugar ring",
+          "pashto": "د قند کړۍ"
+        }
+      ],
+      "correct_option_id": 0,
+      "explanation_dari": "کتاب بیان می‌کند که اساس ساختمان اروماتیک‌ها را حلقه بنزین تشکیل می‌دهد.",
+      "source": "فارمسی شیمیک ۱، مشتقات اروماتیک"
+    },
+    {
+      "id": 17,
+      "category": "فارمسی شیمیک",
+      "question": {
+        "dari": "منابع تهیه هایدروکاربن‌های اروماتیک در متن کدام‌اند؟",
+        "english": "Which sources of aromatic hydrocarbons are listed?",
+        "pashto": "په متن کې د اروماتیک هایدروکاربنونو سرچینې کومې دي؟"
+      },
+      "options": [
+        {
+          "dari": "ذغال‌سنگ و نفت",
+          "english": "Coal and petroleum",
+          "pashto": "سکاره او نفت"
+        },
+        {
+          "dari": "آب و نمک",
+          "english": "Water and salt",
+          "pashto": "اوبه او مالګه"
+        },
+        {
+          "dari": "چوب و شیشه",
+          "english": "Wood and glass",
+          "pashto": "لرګي او ښیښه"
+        },
+        {
+          "dari": "هوا و اکسیجن",
+          "english": "Air and oxygen",
+          "pashto": "هوا او اکسیجن"
+        }
+      ],
+      "correct_option_id": 0,
+      "explanation_dari": "در متن دو منبع ذغال‌سنگ و نفت ذکر شده است.",
+      "source": "فارمسی شیمیک ۱، مشتقات اروماتیک"
+    },
+    {
+      "id": 18,
+      "category": "فارمسی شیمیک",
+      "question": {
+        "dari": "ساده‌ترین امین اروماتیک که در متن نام برده شده کدام است؟",
+        "english": "Which is the simplest aromatic amine named in the text?",
+        "pashto": "په متن کې تر ټولو ساده اروماتیک امین کوم دی؟"
+      },
+      "options": [
+        {
+          "dari": "انیلین",
+          "english": "Aniline",
+          "pashto": "انیلین"
+        },
+        {
+          "dari": "منتول",
+          "english": "Menthol",
+          "pashto": "منتول"
+        },
+        {
+          "dari": "نپروکسین",
+          "english": "Naproxen",
+          "pashto": "ناپروکسن"
+        },
+        {
+          "dari": "کافئین",
+          "english": "Caffeine",
+          "pashto": "کافین"
+        }
+      ],
+      "correct_option_id": 0,
+      "explanation_dari": "کتاب انیلین را ساده‌ترین امین اروماتیک معرفی می‌کند و به سمیت آن اشاره دارد.",
+      "source": "فارمسی شیمیک ۱، مشتقات امین‌دار اروماتیک"
+    },
+    {
+      "id": 19,
+      "category": "فارمسی شیمیک",
+      "question": {
+        "dari": "طبق متن، نپروکسین چه اثراتی دارد؟",
+        "english": "According to the text, what effects does naproxen have?",
+        "pashto": "د متن له مخې ناپروکسن کوم اغېزونه لري؟"
+      },
+      "options": [
+        {
+          "dari": "ضد تب، ضد درد و ضد التهاب",
+          "english": "Antipyretic, analgesic and anti-inflammatory",
+          "pashto": "د تب، درد او التهاب ضد"
+        },
+        {
+          "dari": "ضد قارچ تنها",
+          "english": "Antifungal only",
+          "pashto": "یوازې د فنګس ضد"
+        },
+        {
+          "dari": "ضد سرفه و خلط‌آور",
+          "english": "Antitussive and expectorant",
+          "pashto": "د ټوخي ضد او بلغم ایستونکی"
+        },
+        {
+          "dari": "ضد تشنج",
+          "english": "Anticonvulsant",
+          "pashto": "د تشنج ضد"
+        }
+      ],
+      "correct_option_id": 0,
+      "explanation_dari": "متن نپروکسین را ضد تب، ضد درد و ضد التهاب معرفی می‌کند.",
+      "source": "فارمسی شیمیک ۱، مشتقات اروماتیک"
+    },
+    {
+      "id": 20,
+      "category": "فارمسی شیمیک",
+      "question": {
+        "dari": "طبق متن، منتول از کدام منبع طبیعی به‌دست می‌آید؟",
+        "english": "According to the text, from which natural source is menthol obtained?",
+        "pashto": "د متن له مخې منتول له کومې طبیعي سرچینې ترلاسه کېږي؟"
+      },
+      "options": [
+        {
+          "dari": "اسانس نعناع",
+          "english": "Peppermint oil",
+          "pashto": "د نعناع اسانس"
+        },
+        {
+          "dari": "روغن زیتون",
+          "english": "Olive oil",
+          "pashto": "د زیتون تېل"
+        },
+        {
+          "dari": "ذغال‌سنگ",
+          "english": "Coal",
+          "pashto": "سکاره"
+        },
+        {
+          "dari": "شیر",
+          "english": "Milk",
+          "pashto": "شیدې"
+        }
+      ],
+      "correct_option_id": 0,
+      "explanation_dari": "کتاب می‌گوید منتول از اسانس نعناع و نیز به روش سنتتیک تهیه می‌شود.",
+      "source": "فارمسی شیمیک دوم، ترپن‌ها"
+    },
+    {
+      "id": 21,
+      "category": "Chemic III",
+      "question": {
+        "dari": "در متن Chemic III، کدام گروه از انتی‌بیوتیک‌های انتی‌میکوتیک دارای ساختمان پولی‌اینولیک معرفی شده‌اند؟",
+        "english": "Which antifungal antibiotic group is described as having a polyene structure in Chemic III?",
+        "pashto": "په Chemic III کې د فنګس ضد انټي‌بیوتیکونو کومه ډله د پولی‌اینول جوړښت لرونکې ښودل شوې؟"
+      },
+      "options": [
+        {
+          "dari": "نیستاتین و امفوتریسین",
+          "english": "Nystatin and amphotericin",
+          "pashto": "نیستاتین او امفوتریسین"
+        },
+        {
+          "dari": "پنی‌سیلین و سفالوسپورین",
+          "english": "Penicillin and cephalosporin",
+          "pashto": "پنسلین او سفالوسپورین"
+        },
+        {
+          "dari": "تتراسایکلین و کلورامفنیکول",
+          "english": "Tetracycline and chloramphenicol",
+          "pashto": "ټېټراسایکلین او کلورامفینیکول"
+        },
+        {
+          "dari": "اریترومایسین و آزیتروماسین",
+          "english": "Erythromycin and azithromycin",
+          "pashto": "اریترومایسین او ازیترومایسین"
+        }
+      ],
+      "correct_option_id": 0,
+      "explanation_dari": "متن چند نمونه از جمله نیستاتین و امفوتریسین را در این گروه ذکر می‌کند.",
+      "source": "Chemic III، بخش انتی‌بیوتیک‌های پولی‌اینول"
+    },
+    {
+      "id": 22,
+      "category": "Chemic III",
+      "question": {
+        "dari": "کدام دارو در متن Chemic III در برابر بسیاری از سمارق‌های پاتوژنیک مؤثر ذکر شده است؟",
+        "english": "Which drug is described in Chemic III as effective against many pathogenic fungi?",
+        "pashto": "په Chemic III کې کوم درمل د ډېرو ناروغي‌زېږو فنګسونو پر وړاندې اغېزمن یاد شوی؟"
+      },
+      "options": [
+        {
+          "dari": "امفوتریسین B",
+          "english": "Amphotericin B",
+          "pashto": "امفوتریسین B"
+        },
+        {
+          "dari": "نپروکسین",
+          "english": "Naproxen",
+          "pashto": "ناپروکسن"
+        },
+        {
+          "dari": "کافئین",
+          "english": "Caffeine",
+          "pashto": "کافین"
+        },
+        {
+          "dari": "پروزیرین",
+          "english": "Prozerin",
+          "pashto": "پروزیرین"
+        }
+      ],
+      "correct_option_id": 0,
+      "explanation_dari": "متن امفوتریسین و امفوگلوکامین را در مقابل بسیاری از سمارق‌های پاتوژنیک مؤثر می‌داند.",
+      "source": "Chemic III، بخش ضد قارچ"
+    },
+    {
+      "id": 23,
+      "category": "Chemic III",
+      "question": {
+        "dari": "در تصنیف فارمسی شیمیک کتاب، تتراسیکلین‌ها در کدام دسته آمده‌اند؟",
+        "english": "In the pharmaceutical-chemistry classification, tetracyclines belong to which group?",
+        "pashto": "د فارمسي شیمیک په طبقه‌بندۍ کې ټېټراسایکلینونه په کومه ډله کې راغلي؟"
+      },
+      "options": [
+        {
+          "dari": "انتی‌بیوتیک‌های دارای ساختمان الی‌سیکلیک",
+          "english": "Antibiotics with an alicyclic structure",
+          "pashto": "د الی‌سایکلیک جوړښت لرونکي انټي‌بیوتیکونه"
+        },
+        {
+          "dari": "سلسله اروماتیک",
+          "english": "Aromatic series",
+          "pashto": "اروماتیکه لړۍ"
+        },
+        {
+          "dari": "پولی‌اینولیک",
+          "english": "Polyene",
+          "pashto": "پولی‌اینولیک"
+        },
+        {
+          "dari": "انزایمایسین‌ها",
+          "english": "Enzymicins",
+          "pashto": "انزایمایسینونه"
+        }
+      ],
+      "correct_option_id": 0,
+      "explanation_dari": "کتاب تتراسیکلین‌ها و آنالوگ‌های نیمه‌سنتتیک را در دسته دارای ساختمان الی‌سیکلیک قرار می‌دهد.",
+      "source": "Chemic III، تصنیف انتی‌بیوتیک‌ها"
+    },
+    {
+      "id": 24,
+      "category": "Chemic III",
+      "question": {
+        "dari": "کلورامفنیکول در کدام دسته‌بندی متن قرار گرفته است؟",
+        "english": "In which category is chloramphenicol placed in the text?",
+        "pashto": "کلورامفینیکول په متن کې په کومه ډله کې ځای پر ځای شوی؟"
+      },
+      "options": [
+        {
+          "dari": "سلسله اروماتیک",
+          "english": "Aromatic series",
+          "pashto": "اروماتیکه لړۍ"
+        },
+        {
+          "dari": "الی‌سیکلیک",
+          "english": "Alicyclic",
+          "pashto": "الی‌سایکلیک"
+        },
+        {
+          "dari": "پولی‌اینولیک",
+          "english": "Polyene",
+          "pashto": "پولی‌اینولیک"
+        },
+        {
+          "dari": "ترپن‌ها",
+          "english": "Terpenes",
+          "pashto": "ترپنونه"
+        }
+      ],
+      "correct_option_id": 0,
+      "explanation_dari": "در متن، کلورامفنیکول یا لیومایستین در سلسله اروماتیک قرار داده شده است.",
+      "source": "Chemic III، تصنیف انتی‌بیوتیک‌ها"
+    },
+    {
+      "id": 25,
+      "category": "Chemic III",
+      "question": {
+        "dari": "طبق متن Chemic III، انتی‌بیوتیک‌های انتراسیکلین در موقعیت ۷ چه چیزی دارند؟",
+        "english": "According to Chemic III, what do anthracycline antibiotics have at position 7?",
+        "pashto": "د Chemic III له مخې انتراسیکلین انټي‌بیوتیکونه په ۷ موقعیت کې څه لري؟"
+      },
+      "options": [
+        {
+          "dari": "بقایای امینوسکراید یا زنجیر اولیگوسکراید",
+          "english": "Aminosugar residues or an oligosaccharide chain",
+          "pashto": "د امینوسکرایډ پاتې شوني یا اولیګوسکرایډ زنځیر"
+        },
+        {
+          "dari": "حلقه بنزین تنها",
+          "english": "Benzene ring only",
+          "pashto": "یوازې د بنزین کړۍ"
+        },
+        {
+          "dari": "گروپ هیدروکسیل تنها",
+          "english": "Hydroxyl group only",
+          "pashto": "یوازې هایدروکسیل ګروپ"
+        },
+        {
+          "dari": "اتم کلور",
+          "english": "Chlorine atom",
+          "pashto": "د کلورین اتوم"
+        }
+      ],
+      "correct_option_id": 0,
+      "explanation_dari": "متن موقعیت ۷ انتراسیکلین را دارای بقایای امینوسکراید یا زنجیر اولیگوسکراید توصیف می‌کند.",
+      "source": "Chemic III، انتی‌بیوتیک‌های انتراسیکلیک"
+    },
+    {
+      "id": 26,
+      "category": "کیمیای تحلیلی",
+      "question": {
+        "dari": "کیمیای تحلیلی عمدتاً درباره کدام دو موضوع بحث می‌کند؟",
+        "english": "Which two topics are mainly addressed by analytical chemistry?",
+        "pashto": "تحلیلي کیمیا په عمده توګه د کومو دوو موضوعاتو په اړه بحث کوي؟"
+      },
+      "options": [
+        {
+          "dari": "تشخیص کیفیت و تعیین مقدار مواد",
+          "english": "Identifying quality and determining quantity",
+          "pashto": "د موادو د کیفیت پېژندنه او د مقدار ټاکل"
+        },
+        {
+          "dari": "ساخت حجره و انساج",
+          "english": "Cell and tissue structure",
+          "pashto": "د حجرو او نسجونو جوړښت"
+        },
+        {
+          "dari": "طبقه‌بندی امراض",
+          "english": "Disease classification",
+          "pashto": "د ناروغیو وېش"
+        },
+        {
+          "dari": "ساختار نباتات",
+          "english": "Plant structure",
+          "pashto": "د نباتاتو جوړښت"
+        }
+      ],
+      "correct_option_id": 0,
+      "explanation_dari": "تعریف کتاب، کیمیای تحلیلی را علم تشخیص کیفیت و تعیین مقدار مواد معرفی می‌کند.",
+      "source": "کیمیای تحلیلی، فصل اول، ص ۳"
+    },
+    {
+      "id": 27,
+      "category": "کیمیای تحلیلی",
+      "question": {
+        "dari": "کدام گزینه یکی از چهار پرسش اساسی کیمیای تحلیلی است؟",
+        "english": "Which is one of the four key questions of analytical chemistry?",
+        "pashto": "لاندې کوم یو د تحلیلي کیمیا له څلورو بنسټیزو پوښتنو څخه دی؟"
+      },
+      "options": [
+        {
+          "dari": "چه مقدار است؟",
+          "english": "How much is it?",
+          "pashto": "څومره مقدار لري؟"
+        },
+        {
+          "dari": "چه کسی آن را ساخته؟",
+          "english": "Who manufactured it?",
+          "pashto": "چا جوړ کړی؟"
+        },
+        {
+          "dari": "قیمت آن چند است؟",
+          "english": "What is its price?",
+          "pashto": "بیه یې څو ده؟"
+        },
+        {
+          "dari": "در کدام کشور فروخته می‌شود؟",
+          "english": "In which country is it sold?",
+          "pashto": "په کوم هېواد کې پلورل کېږي؟"
+        }
+      ],
+      "correct_option_id": 0,
+      "explanation_dari": "در اهداف فصل، پرسش How much به تعیین مقدار ماده اشاره دارد.",
+      "source": "کیمیای تحلیلی، فصل اول، ص ۴"
+    },
+    {
+      "id": 28,
+      "category": "کیمیای تحلیلی",
+      "question": {
+        "dari": "در اصطلاحات کیمیای تحلیلی، Sample به چه معنا است؟",
+        "english": "What does the term Sample mean in analytical chemistry?",
+        "pashto": "په تحلیلي کیمیا کې د Sample اصطلاح څه معنا لري؟"
+      },
+      "options": [
+        {
+          "dari": "ماده‌ای که مقدار آن نهایی تعیین می‌شود",
+          "english": "The substance whose amount is finally determined",
+          "pashto": "هغه ماده چې مقدار یې وروستی ټاکل کېږي"
+        },
+        {
+          "dari": "مقدار ماده‌ای که برای آزمایش آنالیت بررسی می‌شود",
+          "english": "A portion of material tested to identify the analyte",
+          "pashto": "د موادو هغه برخه چې د انالیت د معلومولو لپاره ازمویل کېږي"
+        },
+        {
+          "dari": "نتیجه نهایی آزمایش",
+          "english": "The final test result",
+          "pashto": "د ازموینې وروستۍ پایله"
+        },
+        {
+          "dari": "ماده اخلال‌کننده",
+          "english": "An interfering substance",
+          "pashto": "مداخله کوونکې ماده"
+        }
+      ],
+      "correct_option_id": 1,
+      "explanation_dari": "کتاب Sample را مقداری از مواد می‌داند که برای معلوم نمودن آنالیت آزمایش می‌شود.",
+      "source": "کیمیای تحلیلی، فصل اول، ص ۹"
+    },
+    {
+      "id": 29,
+      "category": "کیمیای تحلیلی",
+      "question": {
+        "dari": "Analyte در متن کتاب به کدام ماده گفته شده است؟",
+        "english": "In the textbook, what is called the analyte?",
+        "pashto": "د کتاب له مخې کومې مادې ته Analyte ویل کېږي؟"
+      },
+      "options": [
+        {
+          "dari": "ماده‌ای که بعد از آزمایش نمونه تشخیص و مقدار آن تعیین می‌شود",
+          "english": "The substance identified and quantified after testing the sample",
+          "pashto": "هغه ماده چې د نمونې له ازموینې وروسته پېژندل او مقدار یې ټاکل کېږي"
+        },
+        {
+          "dari": "تمام محلول مورد استفاده",
+          "english": "The entire solution used",
+          "pashto": "ټول کارېدونکی محلول"
+        },
+        {
+          "dari": "ظرف آزمایش",
+          "english": "The laboratory vessel",
+          "pashto": "د لابراتوار لوښی"
+        },
+        {
+          "dari": "ماده‌ای برای شست‌وشو",
+          "english": "A washing material",
+          "pashto": "د مینځلو ماده"
+        }
+      ],
+      "correct_option_id": 0,
+      "explanation_dari": "Analyte ماده‌ای است که پس از اجرای تجارب روی نمونه تشخیص و مقدار آن تعیین می‌شود.",
+      "source": "کیمیای تحلیلی، فصل اول، ص ۱۰"
+    },
+    {
+      "id": 30,
+      "category": "کیمیای تحلیلی",
+      "question": {
+        "dari": "Precision در کتاب به چه مفهوم اشاره دارد؟",
+        "english": "What does Precision refer to in the textbook?",
+        "pashto": "په کتاب کې Precision څه مفهوم لري؟"
+      },
+      "options": [
+        {
+          "dari": "درجه مشابهت اندازه‌گیری‌های تکراری",
+          "english": "Degree of similarity among replicate measurements",
+          "pashto": "د تکراري اندازه‌ګیریو د ورته‌والي درجه"
+        },
+        {
+          "dari": "درستی نام تجارتی دوا",
+          "english": "Accuracy of a drug's brand name",
+          "pashto": "د درملو د تجارتي نوم کره‌والی"
+        },
+        {
+          "dari": "سرعت حل‌شدن ماده",
+          "english": "Dissolution speed of a substance",
+          "pashto": "د مادې د حل کېدو چټکتیا"
+        },
+        {
+          "dari": "مقدار نمونه",
+          "english": "Sample quantity",
+          "pashto": "د نمونې مقدار"
+        }
+      ],
+      "correct_option_id": 0,
+      "explanation_dari": "کتاب Precision را درجه مشابهت اندازه‌گیری‌های تکراری در تست‌های مشابه تعریف می‌کند.",
+      "source": "کیمیای تحلیلی، فصل اول، ص ۱۳"
+    },
+    {
+      "id": 31,
+      "category": "فارمسی شیمیک ۱",
+      "question": {
+        "dari": "فارمسی شیمیک کدام جنبه‌های مرکبات دوایی را مطالعه می‌کند؟",
+        "english": "Which aspects of medicinal compounds does pharmaceutical chemistry study?",
+        "pashto": "فارمسي کیمیا د درملیزو مرکباتو کوم اړخونه څېړي؟"
+      },
+      "options": [
+        {
+          "dari": "سنتیز، خواص فزیکی و کیمیاوی، کنترول کیفیت و شرایط نگهداری",
+          "english": "Synthesis, physical and chemical properties, quality control, and storage conditions",
+          "pashto": "سنتز، فزیکي او کیمیاوي ځانګړنې، د کیفیت کنټرول او د ساتنې شرایط"
+        },
+        {
+          "dari": "فقط قیمت و بسته‌بندی",
+          "english": "Only price and packaging",
+          "pashto": "یوازې بیه او بسته‌بندي"
+        },
+        {
+          "dari": "فقط امراض عفونی",
+          "english": "Only infectious diseases",
+          "pashto": "یوازې ساري ناروغۍ"
+        },
+        {
+          "dari": "فقط تشریح ساختمان نبات",
+          "english": "Only plant anatomy",
+          "pashto": "یوازې د نبات جوړښت"
+        }
+      ],
+      "correct_option_id": 0,
+      "explanation_dari": "متن کتاب این موارد را در تعریف و حوزه مطالعه فارمسی شیمیک ذکر می‌کند.",
+      "source": "فارمسی شیمیک ۱، ص ۳–۴"
+    },
+    {
+      "id": 32,
+      "category": "فارمسی شیمیک ۱",
+      "question": {
+        "dari": "در معرفی یک دوا، کدام نام‌ها در پلان عمومی کتاب ذکر شده‌اند؟",
+        "english": "Which names are listed in the textbook's general plan for introducing a drug?",
+        "pashto": "د درملو د پېژندنې په عمومي پلان کې کوم نومونه یاد شوي دي؟"
+      },
+      "options": [
+        {
+          "dari": "نام جنریک، نام کیمیاوی و در صورت لزوم نام تجارتی",
+          "english": "Generic, chemical, and when needed brand name",
+          "pashto": "جنریک نوم، کیمیاوي نوم او د اړتیا پر مهال تجارتي نوم"
+        },
+        {
+          "dari": "نام مریض و نام شفاخانه",
+          "english": "Patient and hospital names",
+          "pashto": "د ناروغ او روغتون نومونه"
+        },
+        {
+          "dari": "نام کشور و شرکت حمل‌ونقل",
+          "english": "Country and transport company",
+          "pashto": "د هېواد او لېږد شرکت نومونه"
+        },
+        {
+          "dari": "نام رنگ و شکل تابلیت",
+          "english": "Color and tablet shape",
+          "pashto": "د ګولۍ رنګ او بڼه"
+        }
+      ],
+      "correct_option_id": 0,
+      "explanation_dari": "کتاب در بخش معرفی دوا، نام علمی (جنریک)، نام کیمیاوی و در صورت لزوم نام تجارتی را می‌آورد.",
+      "source": "فارمسی شیمیک ۱، ص ۶"
+    },
+    {
+      "id": 33,
+      "category": "فارمسی شیمیک ۱",
+      "question": {
+        "dari": "در انتخاب روش سنتیز دوا، کدام معیار در کتاب برجسته شده است؟",
+        "english": "Which criterion is emphasized when selecting a drug synthesis method?",
+        "pashto": "د درملو د سنتز د طریقې په ټاکلو کې کوم معیار مهم ګڼل شوی؟"
+      },
+      "options": [
+        {
+          "dari": "اقتصادی‌بودن روش و دسترسی آسان به مواد اولیه",
+          "english": "Economical method and easy availability of raw materials",
+          "pashto": "د طریقې اقتصادي‌والی او خامو موادو ته اسانه لاسرسی"
+        },
+        {
+          "dari": "طولانی‌بودن زمان تولید",
+          "english": "Long production time",
+          "pashto": "د تولید اوږد وخت"
+        },
+        {
+          "dari": "استفاده از مواد کمیاب",
+          "english": "Use of rare materials",
+          "pashto": "د نادرو موادو کارول"
+        },
+        {
+          "dari": "پیچیده‌بودن مراحل بدون توجه به هزینه",
+          "english": "Complex steps regardless of cost",
+          "pashto": "له لګښت پرته د پړاوونو پېچلتیا"
+        }
+      ],
+      "correct_option_id": 0,
+      "explanation_dari": "کتاب می‌گوید روش سنتیز باید بیشتر اقتصادی باشد و مواد اولیه آن به سهولت به‌دست آید.",
+      "source": "فارمسی شیمیک ۱، ص ۷"
+    },
+    {
+      "id": 34,
+      "category": "فارمسی شیمیک ۱",
+      "question": {
+        "dari": "مطالعه دوا از نگاه فارمسی شیمیک در کتاب به چند شیوه کلی بیان شده است؟",
+        "english": "How many broad approaches to studying a drug are described in the textbook?",
+        "pashto": "په کتاب کې د فارمسي کیمیا له نظره د درملو د مطالعې څو عمومي لارې بیان شوې دي؟"
+      },
+      "options": [
+        {
+          "dari": "دو شیوه",
+          "english": "Two approaches",
+          "pashto": "دوه لارې"
+        },
+        {
+          "dari": "سه شیوه",
+          "english": "Three approaches",
+          "pashto": "درې لارې"
+        },
+        {
+          "dari": "چهار شیوه",
+          "english": "Four approaches",
+          "pashto": "څلور لارې"
+        },
+        {
+          "dari": "پنج شیوه",
+          "english": "Five approaches",
+          "pashto": "پنځه لارې"
+        }
+      ],
+      "correct_option_id": 1,
+      "explanation_dari": "کتاب سه مورد را ذکر می‌کند: از نگاه فارمکودینامیک/فزیولوژی، از نظر کیمیاوی، و اختلاط هر دو تصنیف.",
+      "source": "فارمسی شیمیک ۱، ص ۵"
+    },
+    {
+      "id": 35,
+      "category": "فارمسی شیمیک دوم",
+      "question": {
+        "dari": "هیتروسیکل‌ها در تعریف کتاب علاوه بر کاربن، معمولاً شامل کدام اتم‌ها هستند؟",
+        "english": "Besides carbon, which atoms are typically present in heterocycles according to the text?",
+        "pashto": "د متن له مخې هیتروسیکلونه د کاربن ترڅنګ عموماً کوم اتومونه لري؟"
+      },
+      "options": [
+        {
+          "dari": "نایتروجن، اکسیجن و سلفر",
+          "english": "Nitrogen, oxygen, and sulfur",
+          "pashto": "نایتروجن، اکسیجن او سلفر"
+        },
+        {
+          "dari": "سدیم، کلسیم و آهن",
+          "english": "Sodium, calcium, and iron",
+          "pashto": "سوډیم، کلسیم او اوسپنه"
+        },
+        {
+          "dari": "کلور، بروم و یود",
+          "english": "Chlorine, bromine, and iodine",
+          "pashto": "کلورین، برومین او آیودین"
+        },
+        {
+          "dari": "هایدروجن، هلیم و نیون",
+          "english": "Hydrogen, helium, and neon",
+          "pashto": "هایدروجن، هیلیم او نیون"
+        }
+      ],
+      "correct_option_id": 0,
+      "explanation_dari": "در تعریف هیتروسیکل‌ها، علاوه بر کاربن اتم‌های نایتروجن، اکسیجن و سلفر ذکر شده‌اند.",
+      "source": "فارمسی شیمیک دوم، ص ۳"
+    },
+    {
+      "id": 36,
+      "category": "فارمسی شیمیک دوم",
+      "question": {
+        "dari": "هیتروسیکل‌های پنج و شش اتمه دارای یک یا چند هیترواتم از نگاه طبی چه اهمیتی دارند؟",
+        "english": "What medical importance is noted for five- and six-membered heterocycles containing heteroatoms?",
+        "pashto": "د پنځو او شپږو غړو هیتروسیکلونو طبي اهمیت څه یاد شوی؟"
+      },
+      "options": [
+        {
+          "dari": "از اهمیت طبی برخوردار اند",
+          "english": "They have medical importance",
+          "pashto": "طبي اهمیت لري"
+        },
+        {
+          "dari": "هیچ کاربردی ندارند",
+          "english": "They have no application",
+          "pashto": "هېڅ استعمال نه لري"
+        },
+        {
+          "dari": "فقط در صنایع فلزی کاربرد دارند",
+          "english": "They are used only in metal industries",
+          "pashto": "یوازې د فلزاتو په صنعت کې کارېږي"
+        },
+        {
+          "dari": "فقط گازهای بی‌اثر اند",
+          "english": "They are only inert gases",
+          "pashto": "یوازې بې‌اغېزې ګازونه دي"
+        }
+      ],
+      "correct_option_id": 0,
+      "explanation_dari": "متن به‌طور مشخص پنج و شش اتمه‌هایی را که یک یا چند هیترواتم دارند دارای اهمیت طبی می‌داند.",
+      "source": "فارمسی شیمیک دوم، ص ۴"
+    },
+    {
+      "id": 37,
+      "category": "فارمسی شیمیک دوم",
+      "question": {
+        "dari": "کدام گزینه نمونه هیتروسیکل پنج اتمه ساده با یک هیترواتم است؟",
+        "english": "Which is an example of a simple five-membered heterocycle with one heteroatom?",
+        "pashto": "کوم یو د یوه هیترواتم لرونکی ساده پنځه‌غړی هیتروسیکل دی؟"
+      },
+      "options": [
+        {
+          "dari": "فوران",
+          "english": "Furan",
+          "pashto": "فوران"
+        },
+        {
+          "dari": "پیریمیدین",
+          "english": "Pyrimidine",
+          "pashto": "پیریمیدین"
+        },
+        {
+          "dari": "پیریدازین",
+          "english": "Pyridazine",
+          "pashto": "پیریدازین"
+        },
+        {
+          "dari": "پاراتیازین",
+          "english": "Parathiazine",
+          "pashto": "پاراتیازین"
+        }
+      ],
+      "correct_option_id": 0,
+      "explanation_dari": "فوران در فهرست هیتروسیکل‌های پنج اتمه ساده با یک هیترواتم آمده است.",
+      "source": "فارمسی شیمیک دوم، ص ۶"
+    },
+    {
+      "id": 38,
+      "category": "فارمسی شیمیک دوم",
+      "question": {
+        "dari": "کدام ترکیب در گروه هیتروسیکل‌های پنج اتمه مغلق با چند هیترواتم آمده است؟",
+        "english": "Which compound is listed among complex five-membered heterocycles with several heteroatoms?",
+        "pashto": "کوم مرکب د څو هیترواتم لرونکو مغلقو پنځه‌غړو هیتروسیکلونو په ډله کې راغلی؟"
+      },
+      "options": [
+        {
+          "dari": "ایمیدازول",
+          "english": "Imidazole",
+          "pashto": "ایمیدازول"
+        },
+        {
+          "dari": "پیپریدین",
+          "english": "Piperidine",
+          "pashto": "پیپریدین"
+        },
+        {
+          "dari": "پیران",
+          "english": "Pyran",
+          "pashto": "پیران"
+        },
+        {
+          "dari": "ازیپین",
+          "english": "Azepine",
+          "pashto": "ازیپین"
+        }
+      ],
+      "correct_option_id": 0,
+      "explanation_dari": "ایمیدازول در دسته هیتروسیکل‌های پنج اتمه مغلق با چند هیترواتم ذکر شده است.",
+      "source": "فارمسی شیمیک دوم، ص ۷"
+    },
+    {
+      "id": 39,
+      "category": "فارمسی شیمیک دوم",
+      "question": {
+        "dari": "کدام مورد نمونه هیتروسیکل شش اتمه ساده با یک هیترواتم است؟",
+        "english": "Which is an example of a simple six-membered heterocycle with one heteroatom?",
+        "pashto": "کوم یو د یوه هیترواتم لرونکی ساده شپږ‌غړی هیتروسیکل دی؟"
+      },
+      "options": [
+        {
+          "dari": "پیریدین",
+          "english": "Pyridine",
+          "pashto": "پیریدین"
+        },
+        {
+          "dari": "تیازول",
+          "english": "Thiazole",
+          "pashto": "تیازول"
+        },
+        {
+          "dari": "تترازول",
+          "english": "Tetrazole",
+          "pashto": "تترازول"
+        },
+        {
+          "dari": "پیرازول",
+          "english": "Pyrazole",
+          "pashto": "پیرازول"
+        }
+      ],
+      "correct_option_id": 0,
+      "explanation_dari": "پیریدین در فهرست هیتروسیکل‌های شش اتمه ساده با یک هیترواتم آمده است.",
+      "source": "فارمسی شیمیک دوم، ص ۸"
+    },
+    {
+      "id": 40,
+      "category": "فارمسیوتیکس جلد سوم",
+      "question": {
+        "dari": "گرانول دوایی در متن کتاب از چسپیدن چه چیزی به وجود می‌آید؟",
+        "english": "According to the text, granules are formed by the adhesion of what?",
+        "pashto": "د متن له مخې درملیز ګرانولونه د څه شي په نښتلو جوړېږي؟"
+      },
+      "options": [
+        {
+          "dari": "ذرات پودر به یکدیگر",
+          "english": "Powder particles to one another",
+          "pashto": "د پوډر ذرات یو له بل سره"
+        },
+        {
+          "dari": "قطرات روغن به آب",
+          "english": "Oil droplets to water",
+          "pashto": "د تېلو څاڅکي له اوبو سره"
+        },
+        {
+          "dari": "بلورهای نمک به شیشه",
+          "english": "Salt crystals to glass",
+          "pashto": "د مالګې بلورونه له ښیښې سره"
+        },
+        {
+          "dari": "الیاف به فلز",
+          "english": "Fibers to metal",
+          "pashto": "فایبرونه له فلز سره"
+        }
+      ],
+      "correct_option_id": 0,
+      "explanation_dari": "کتاب گرانول را ذرات پودری می‌داند که به یکدیگر چسپیده و کتله‌ای با قطر مشخص می‌سازند.",
+      "source": "فارمسیوتیکس جلد سوم، فصل اول، ص ۲"
+    },
+    {
+      "id": 41,
+      "category": "فارمسیوتیکس جلد سوم",
+      "question": {
+        "dari": "قطر تقریبی گرانول‌های دوایی ذکرشده در کتاب چقدر است؟",
+        "english": "What approximate diameter is given for the pharmaceutical granules in the text?",
+        "pashto": "په متن کې د درملیزو ګرانولونو نږدې قطر څومره ښودل شوی؟"
+      },
+      "options": [
+        {
+          "dari": "۲ تا ۴ میلی‌متر",
+          "english": "2 to 4 millimeters",
+          "pashto": "۲ تر ۴ ملي‌متره"
+        },
+        {
+          "dari": "۰٫۱ تا ۰٫۲ میلی‌متر",
+          "english": "0.1 to 0.2 millimeters",
+          "pashto": "۰٫۱ تر ۰٫۲ ملي‌متره"
+        },
+        {
+          "dari": "۵ تا ۸ سانتی‌متر",
+          "english": "5 to 8 centimeters",
+          "pashto": "۵ تر ۸ سانتي‌متره"
+        },
+        {
+          "dari": "۱۰ تا ۱۲ میلی‌متر",
+          "english": "10 to 12 millimeters",
+          "pashto": "۱۰ تر ۱۲ ملي‌متره"
+        }
+      ],
+      "correct_option_id": 0,
+      "explanation_dari": "در متن، قطر گرانول‌های مورد بحث ۲–۴ میلی‌متر ذکر شده است.",
+      "source": "فارمسیوتیکس جلد سوم، فصل اول، ص ۲"
+    },
+    {
+      "id": 42,
+      "category": "فارمسیوتیکس جلد سوم",
+      "question": {
+        "dari": "یکی از مزایای پودرها و گرانول‌ها نسبت به تابلیت و کپسول چیست؟",
+        "english": "What is one advantage of powders and granules over tablets and capsules?",
+        "pashto": "د ټابلیټ او کپسول په پرتله د پوډرونو او ګرانولونو یوه ګټه څه ده؟"
+      },
+      "options": [
+        {
+          "dari": "انحلال سریع‌تر در برخی محصولات فمی",
+          "english": "Faster dissolution in some oral products",
+          "pashto": "په ځینو خولې‌له‌لارې محصولاتو کې چټک حل کېدل"
+        },
+        {
+          "dari": "نیاز قطعی به تزریق",
+          "english": "They always require injection",
+          "pashto": "تل د پیچکارۍ اړتیا"
+        },
+        {
+          "dari": "عدم امکان بسته‌بندی",
+          "english": "They cannot be packaged",
+          "pashto": "بسته‌بندي یې ناشونې ده"
+        },
+        {
+          "dari": "نداشتن استعمال داخلی",
+          "english": "They have no internal use",
+          "pashto": "داخلي استعمال نه لري"
+        }
+      ],
+      "correct_option_id": 0,
+      "explanation_dari": "کتاب انحلال سریع‌تر را از مزایای پودرها و گرانول‌های فمی نسبت به تابلیت و کپسول می‌شمارد.",
+      "source": "فارمسیوتیکس جلد سوم، فصل اول، ص ۳"
+    },
+    {
+      "id": 43,
+      "category": "فارمسیوتیکس جلد سوم",
+      "question": {
+        "dari": "پودرهای منقسم معمولاً چگونه بسته‌بندی می‌شوند؟",
+        "english": "How are divided powders commonly packaged?",
+        "pashto": "منقسم پوډرونه عموماً څنګه بسته‌بندي کېږي؟"
+      },
+      "options": [
+        {
+          "dari": "به‌صورت جداگانه و پیچیده‌شده در کاغذ یا بسته‌های مناسب",
+          "english": "Individually divided and wrapped in paper or suitable sachets",
+          "pashto": "جلا جلا وېشل شوي او په کاغذ یا مناسبو کڅوړو کې تاو شوي"
+        },
+        {
+          "dari": "فقط در بوتل‌های بزرگ باز",
+          "english": "Only in large open bottles",
+          "pashto": "یوازې په لویو پرانیستو بوتلونو کې"
+        },
+        {
+          "dari": "به‌صورت محلول تزریقی",
+          "english": "As an injectable solution",
+          "pashto": "د پیچکارۍ د محلول په بڼه"
+        },
+        {
+          "dari": "بدون هیچ نوع بسته‌بندی",
+          "english": "Without any packaging",
+          "pashto": "بې له هر ډول بسته‌بندۍ"
+        }
+      ],
+      "correct_option_id": 0,
+      "explanation_dari": "کتاب می‌گوید پودرهای منقسم به شکل منفرد تقسیم شده و در کاغذ پیچانیده می‌شوند؛ بسته‌بندی ساشه نیز ذکر شده است.",
+      "source": "فارمسیوتیکس جلد سوم، فصل اول، ص ۴"
+    },
+    {
+      "id": 44,
+      "category": "فارمسیوتیکس جلد سوم",
+      "question": {
+        "dari": "برای پاشیدن پودر روی زخم، کدام شرط در کتاب ذکر شده است؟",
+        "english": "What condition does the textbook specify for powder applied to wounds?",
+        "pashto": "پر زخمونو د شیندل کېدونکو پوډرونو لپاره کوم شرط یاد شوی؟"
+      },
+      "options": [
+        {
+          "dari": "باید معقم باشد",
+          "english": "It must be sterile",
+          "pashto": "باید تعقیم شوی وي"
+        },
+        {
+          "dari": "باید شیرین باشد",
+          "english": "It must be sweet",
+          "pashto": "باید خوږ وي"
+        },
+        {
+          "dari": "باید رنگ‌دار باشد",
+          "english": "It must be colored",
+          "pashto": "باید رنګ ولري"
+        },
+        {
+          "dari": "باید در آب نامحلول باشد",
+          "english": "It must be insoluble in water",
+          "pashto": "باید په اوبو کې نه حل کېدونکی وي"
+        }
+      ],
+      "correct_option_id": 0,
+      "explanation_dari": "کتاب تصریح می‌کند پودر مورد استفاده روی زخم باید معقم باشد.",
+      "source": "فارمسیوتیکس جلد سوم، فصل اول، ص ۶"
+    },
+    {
+      "id": 45,
+      "category": "سوالات فارمکولوژی",
+      "question": {
+        "dari": "علم فارمکولوژی در جزوه به چه صورت تعریف شده است؟",
+        "english": "How is pharmacology defined in the pharmacology handout?",
+        "pashto": "په فارمکولوژۍ جزوه کې فارمکولوژي څنګه تعریف شوې؟"
+      },
+      "options": [
+        {
+          "dari": "علم مطالعه دوا و تأثیرات متقابل آن با عضویت انسان",
+          "english": "The study of drugs and their interactions with the human body",
+          "pashto": "د درملو او له انساني بدن سره د هغوی د متقابل اغېز مطالعه"
+        },
+        {
+          "dari": "علم مطالعه نباتات",
+          "english": "The study of plants",
+          "pashto": "د نباتاتو مطالعه"
+        },
+        {
+          "dari": "علم مطالعه امراض تنها",
+          "english": "The study of diseases only",
+          "pashto": "یوازې د ناروغیو مطالعه"
+        },
+        {
+          "dari": "علم مطالعه مواد غذایی",
+          "english": "The study of food materials",
+          "pashto": "د خوړو د موادو مطالعه"
+        }
+      ],
+      "correct_option_id": 0,
+      "explanation_dari": "گزینه ج در سؤال اول جزوه همین تعریف را ارائه می‌کند.",
+      "source": "سوالات فارمکولوژی، ص ۱، سؤال ۱"
+    },
+    {
+      "id": 46,
+      "category": "سوالات فارمکولوژی",
+      "question": {
+        "dari": "طبق جزوه، اصطلاح «عضویت با دوا چه می‌کند؟» به کدام شاخه مربوط است؟",
+        "english": "According to the handout, which branch relates to the question 'What does the body do to the drug?'",
+        "pashto": "د جزوې له مخې «بدن له درملو سره څه کوي؟» له کومې څانګې سره تړاو لري؟"
+      },
+      "options": [
+        {
+          "dari": "فارماکوکینیتیک",
+          "english": "Pharmacokinetics",
+          "pashto": "فارماکوکینیتیک"
+        },
+        {
+          "dari": "فارماکودینامیک",
+          "english": "Pharmacodynamics",
+          "pashto": "فارماکودینامیک"
+        },
+        {
+          "dari": "فارماکوویژیلانس",
+          "english": "Pharmacovigilance",
+          "pashto": "فارماکوویجیلانس"
+        },
+        {
+          "dari": "فارماکوژنتیک",
+          "english": "Pharmacogenetics",
+          "pashto": "فارماکوژنتیک"
+        }
+      ],
+      "correct_option_id": 0,
+      "explanation_dari": "در سؤال پنجم جزوه، پاسخ «فارماکوکینیتیک» برای این عبارت مشخص شده است.",
+      "source": "سوالات فارمکولوژی، ص ۱، سؤال ۵"
+    },
+    {
+      "id": 47,
+      "category": "سوالات فارمکولوژی",
+      "question": {
+        "dari": "طبق جزوه، «دوا با عضویت چه می‌کند؟» به کدام اصطلاح اشاره دارد؟",
+        "english": "According to the handout, which term means 'What does the drug do to the body?'",
+        "pashto": "د جزوې له مخې «درمل له بدن سره څه کوي؟» کومې اصطلاح ته اشاره کوي؟"
+      },
+      "options": [
+        {
+          "dari": "فارماکودینامیک",
+          "english": "Pharmacodynamics",
+          "pashto": "فارماکودینامیک"
+        },
+        {
+          "dari": "فارماکوکینیتیک",
+          "english": "Pharmacokinetics",
+          "pashto": "فارماکوکینیتیک"
+        },
+        {
+          "dari": "فارماکوویژیلانس",
+          "english": "Pharmacovigilance",
+          "pashto": "فارماکوویجیلانس"
+        },
+        {
+          "dari": "فارماکوژنتیک",
+          "english": "Pharmacogenetics",
+          "pashto": "فارماکوژنتیک"
+        }
+      ],
+      "correct_option_id": 0,
+      "explanation_dari": "در سؤال ششم جزوه، پاسخ «فارماکودینامیک» آمده است.",
+      "source": "سوالات فارمکولوژی، ص ۱، سؤال ۶"
+    },
+    {
+      "id": 48,
+      "category": "سوالات فارمکولوژی",
+      "question": {
+        "dari": "طبق جزوه، Therapeutics به کدام معنا تعریف شده است؟",
+        "english": "How is Therapeutics defined in the handout?",
+        "pashto": "په جزوه کې Therapeutics څنګه تعریف شوې؟"
+      },
+      "options": [
+        {
+          "dari": "استعمال ادویه در تداوی و وقایه امراض",
+          "english": "Use of medicines in treatment and prevention of diseases",
+          "pashto": "د ناروغیو په درملنه او مخنیوي کې د درملو استعمال"
+        },
+        {
+          "dari": "مطالعه ساختمان کیمیاوی دوا",
+          "english": "Study of the chemical structure of drugs",
+          "pashto": "د درملو د کیمیاوي جوړښت مطالعه"
+        },
+        {
+          "dari": "مطالعه گیاهان طبی",
+          "english": "Study of medicinal plants",
+          "pashto": "د طبي بوټو مطالعه"
+        },
+        {
+          "dari": "اندازه‌گیری فشار خون",
+          "english": "Measurement of blood pressure",
+          "pashto": "د وینې فشار اندازه کول"
+        }
+      ],
+      "correct_option_id": 0,
+      "explanation_dari": "در سؤال هفتم جزوه، تعریف Therapeutics استعمال ادویه در تداوی و وقایه امراض است.",
+      "source": "سوالات فارمکولوژی، ص ۲، سؤال ۷"
+    },
+    {
+      "id": 49,
+      "category": "سوالات فارمکولوژی",
+      "question": {
+        "dari": "در جزوه، کیموتراپی به مطالعه استفاده از کدام مواد در تداوی چه نوع امراض پیوند داده شده است؟",
+        "english": "In the handout, chemotherapy is linked to using which substances to treat which diseases?",
+        "pashto": "په جزوه کې کیموتراپي د کومو موادو د استعمال او د کومو ناروغیو د درملنې له مطالعې سره تړل شوې؟"
+      },
+      "options": [
+        {
+          "dari": "مواد کیمیاوی در تداوی امراض انتانی و خبیثه",
+          "english": "Chemical substances in treating infectious and malignant diseases",
+          "pashto": "کیمیاوي مواد د ساري او خبیثو ناروغیو په درملنه کې"
+        },
+        {
+          "dari": "مواد غذایی در تداوی شکستگی",
+          "english": "Nutritional substances for treating fractures",
+          "pashto": "غذایي مواد د ماتېدنو په درملنه کې"
+        },
+        {
+          "dari": "مواد حرارتی در تداوی سوختگی",
+          "english": "Thermal substances for treating burns",
+          "pashto": "حرارتي مواد د سوځېدنې په درملنه کې"
+        },
+        {
+          "dari": "مواد نباتی در تداوی کم‌خونی",
+          "english": "Plant substances for treating anemia",
+          "pashto": "نباتي مواد د کم‌خونۍ په درملنه کې"
+        }
+      ],
+      "correct_option_id": 0,
+      "explanation_dari": "در سؤال هشتم جزوه، گزینه الف استفاده از مواد کیمیاوی در تداوی امراض انتانی و خبیثه را بیان می‌کند.",
+      "source": "سوالات فارمکولوژی، ص ۲، سؤال ۸"
+    },
+    {
+      "id": 50,
+      "category": "سوالات فارمکولوژی",
+      "question": {
+        "dari": "Pharmacovigilance در جزوه با کدام موضوع مرتبط دانسته شده است؟",
+        "english": "Which topic is Pharmacovigilance associated with in the handout?",
+        "pashto": "په جزوه کې Pharmacovigilance له کومې موضوع سره تړل شوې؟"
+      },
+      "options": [
+        {
+          "dari": "تأثیرات ناگوار ادویه",
+          "english": "Adverse effects of medicines",
+          "pashto": "د درملو ناوړه اغېزې"
+        },
+        {
+          "dari": "ساختار نباتات",
+          "english": "Plant structure",
+          "pashto": "د نباتاتو جوړښت"
+        },
+        {
+          "dari": "قیمت ادویه",
+          "english": "Medicine prices",
+          "pashto": "د درملو بیې"
+        },
+        {
+          "dari": "رنگ تابلیت",
+          "english": "Tablet color",
+          "pashto": "د ټابلیټ رنګ"
+        }
+      ],
+      "correct_option_id": 0,
+      "explanation_dari": "در سؤال نهم جزوه، گزینه ج «تأثیرات ناگوار ادویه» را به Pharmacovigilance مربوط می‌سازد.",
+      "source": "سوالات فارمکولوژی، ص ۲، سؤال ۹"
+    }
+  ]
+}
